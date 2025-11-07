@@ -13,3 +13,9 @@ Este repo esta basado en el video del Canal Hola mundo - [Aprende JavaScript Aho
 El curso ejecuta los scripts agregandolos al html para demostrar su uso en web para principiantes pero si no se requiere puede usarse ejecutando node en la consola
 
 https://youtu.be/QoC4RxNIs5M
+
+
+
+
+TODO: 
+* Agregar ejemplos de Clases, herencia y polimorfismo
